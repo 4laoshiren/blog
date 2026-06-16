@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+:root {
+    font-family: serif;
+}
+
+pre {
+    background-color: transparent;
+}
+
+pre code {
+    font-family: 'Maple Mono';
+}
+
+::selection {
+    background-color: #b4c3be;
+}
