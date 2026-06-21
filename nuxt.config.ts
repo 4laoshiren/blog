@@ -24,4 +24,7 @@ export default defineNuxtConfig({
         },
     },
     // sourcemap: true,
+    routeRules: {
+        "/api/tosbucket": { proxy: "http://localhost:3001/api/tosbucket" },
+    }
 });

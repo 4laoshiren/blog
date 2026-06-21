@@ -7,6 +7,7 @@
         <NuxtLink class="hover:underline" to="/articles">Articles</NuxtLink>
         <NuxtLink class="hover:underline" to="/projects">Projects</NuxtLink>
         <NuxtLink class="hover:underline" to="/bookmarks">Bookmarks</NuxtLink>
+        <NuxtLink class="hover:underline" to="/gallery">Gallery</NuxtLink>
     </nav>
 </template>
 
